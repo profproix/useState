@@ -82,7 +82,7 @@ In the next lab, you’ll combine state with events to see it in action. Keep th
    import RestaurantsContainer from "./components/RestaurantsContainer.jsx";
 
    function App() {
-   const [restaurantState, setRestaurants] = useState([restaurants]);
+   const [restaurantState, setRestaurants] = useState([...restaurants]);
 
    return (
     <div className="App">
